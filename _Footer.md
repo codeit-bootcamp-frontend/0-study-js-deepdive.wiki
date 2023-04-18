@@ -1,1 +1,1 @@
-<span><h2><a href="#">토론과 질문</a></h2><span><span><h2><a href="#"><h2>주차 별 주제</a></h2><span>
+<span><h2><a href="#">토론과 질문</a></h2><span><span><h2><a href="#">주차 별 주제</a></h2><span>
