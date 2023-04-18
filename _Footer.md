@@ -1,1 +1,1 @@
-<span><h2><a href="discussions">토론과 질문</a></h2><span><span><h2><a href="#">주차 별 주제</a></h2><span>
+<span><h2><a href="https://github.com/codeit-bootcamp-frontend/0-study-js-deepdive/discussions">토론과 질문</a></h2><span><span><h2><a href="https://github.com/codeit-bootcamp-frontend/0-study-js-deepdive/issues">주차 별 주제</a></h2><span>
